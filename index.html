@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+      .main{
+         display: flex;
+         flex-direction: column;
+         justify-content: space-between;
+         align-items: right;
+         padding-left: 20px;
+      }
+      img{
+         width: 150px;
+         height: 100px;
+         position: relative;
+         left: 300px;
+         bottom: 600px;
+      }
+      button{
+         width: 200px;
+         height: 30px;
+         background-color: aqua;
+         border-radius: 10px;
+      }
+      #p1{
+         border: 2px solid black;
+         border-radius: 20px;
+         width: 200px;
+         height: 150px;
+         position: relative;
+         bottom: 200px;
+         /* top: 30px; */
+         left: 280px;
+
+         background-color: cadetblue;
+      }
+      #p2,#p3,#p4{
+         position: relative;
+         left: 285px;
+         bottom: 320px;
+      }
+      /* .water {
+            position: absolute;
+            width: 300px;
+            height:270px;
+            border-radius: 90px;
+            content: "";
+            bottom: 60px;
+            z-index: -1;
+            left: -39px;
+        }
+      .water {
+            background-color: rgb(247, 102, 193);
+            animation-name: float;
+            animation-duration: 4s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+        @keyframes float{
+           0% {}
+
+            100% {
+                transform: rotate(-0deg);
+            }
+        } */
+    </style>
+</head>
+<body>
+    <div class="main" style="border: 2px solid black; width:500px;height: 500px;">
+            <div><h1>Bus Ticket Booking</h1></div>
+            
+            <div><label for="">Enter Bus Name:</label></div>
+            <div><input type="text" name="" id="i1">  </div>  
+            <div><label for="">Enter Your Age:</label></div>
+            <div><input type="number" name="" id="i2"></div>
+            <div><label for="">Select Seat Route:</label></div>
+             <div><select name="" id="a">
+                <option value="">Select The Option</option>
+                <option value="500">Trichy-Chennai</option>
+                <option value="300">Trichy-Namakkal</option>
+             </select></div>
+            <div><label for="">Seat Type Type:</label></div>
+            <div><select name="" id="b">
+                <option value="">Select The Option</option>
+                <option value="500">Regular Seat(500)</option>
+                <option value="700">premium Seat(700)</option>
+                <option value="1000">vip Seat(1000)</option>
+             </select></div>
+            <div><label for="">Select Bus Type:</label></div>
+             <div><select name="" id="c">
+                <option value="">Select The Option</option>
+                <option value="100">Ac Bus(100)</option>
+                <option value="50">ordinary bus(50)</option>
+             </select></div>
+             <div><label for="">Enter The Number of Tickets:</label></div>
+             <div><input type="number" name="" id="i3"></div>
+             <div><button onclick="myfun()">Submit</button></div>
+             <div class="s">
+               <p id="p1"><b><u>Booking Summary</u></b> <br></p>
+               <p id="p2">Bus name -</p>
+               <p id="p3">Bus route - </p>
+               <p id="p4">Total price -</p>
+            </div>
+             <img src="./bus img.png" alt="">
+            </div>
+    </div>
+   <script>
+    function myfun(){
+
+
+var i1=document.getElementById("i1").value 
+var i2=document.getElementById("i2").value
+var a=document.getElementById("a").value 
+var b=document.getElementById("b").value 
+var c=document.getElementById("c").value
+var i3=document.getElementById("i3").value
+var p1=document.getElementById("p1")
+
+var result=(i3*a)+(i3*b)+(i3*c)
+var busname=i1
+var busroute=a
+p1.innerHTML="booking summary"
+p2.innerHTML="Bus name "+String(busname)
+p3.innerHTML="Bus route-"+String(busroute)
+p4.innerHTML="toatl price-"+String(result)
+ }
+
+   </script>
+</body>
+</html>
